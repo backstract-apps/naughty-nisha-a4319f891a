@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: naughty-nisha-a4319f891a-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: naughty-nisha-a4319f891a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
